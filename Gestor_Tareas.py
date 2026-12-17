@@ -17,7 +17,7 @@ class Gestor():
     def guardar_actividades(self):
         actividad_a_guardar = input("Digita la actividad que deseas guardar").strip()
 
-        if  len(actividad_a_guardar) <1:
+        if  not (actividad_a_guardar):
             print("No escribiste ninguna actividad para almacenar")
             return
         
